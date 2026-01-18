@@ -125,7 +125,7 @@ export default function Landing() {
             className="w-[200px] h-[200px] md:w-[400px] md:h-[400px] rounded-full border flex items-center justify-center md:py-10 md:px-10"
           >
             <img
-              src="/your-image.jpg"
+              src=""
               alt="my image"
               className="w-[150px] h-[150px] bg-gray-400 md:w-[350px] md:h-[350px] rounded-full"
             />
