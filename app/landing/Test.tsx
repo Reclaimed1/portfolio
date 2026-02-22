@@ -6,7 +6,7 @@ export default function Test() {
         Here are some of my projects showcasing my skills and expertise as a
         full-stack web developer:
       </p>
-      <div className="grid grid-cols-1                                gap-3 md:grid-cols-3 md:gap-3 mt-5 md:mt-10">
+      <div className="grid grid-cols-1 gap-3 md:grid-cols-3 md:gap-3 mt-5 md:mt-10">
         <a
           className="group relative hover:cursor-pointer"
           href="https://transport-bice.vercel.app/"
@@ -17,7 +17,7 @@ export default function Test() {
             alt="first-project"
             className="w-[400px] h-[300px]"
           />
-          <div className="hidden group-hover:flex w-full h-10 bg-black text-white font-bold absolute bottom-0 items-center justify-center">
+          <div className="opacity-0 group-hover:opacity-100 flex transition duration-500 w-full h-10 bg-black text-white font-bold absolute bottom-0 items-center justify-center ">
             TransitFlow
           </div>
         </a>
@@ -31,7 +31,7 @@ export default function Test() {
             alt="first-project"
             className="w-[400px] h-[300px]"
           />
-          <div className="hidden group-hover:flex w-full h-10 bg-black text-white font-bold absolute bottom-0 items-center justify-center">
+          <div className="opacity-0 group-hover:opacity-100 flex transition duration-500  w-full h-10 bg-black text-white font-bold absolute bottom-0 items-center justify-center">
             The Dust
           </div>
         </a>
@@ -45,7 +45,7 @@ export default function Test() {
             alt="first-project"
             className="w-[400px] h-[300px]"
           />
-          <div className="hidden group-hover:flex w-full h-10 bg-black text-white font-bold absolute bottom-0 items-center justify-center">
+          <div className="opacity-0 group-hover:opacity-100 flex transition duration-500  w-full h-10 bg-black text-white font-bold absolute bottom-0 items-center justify-center">
             Hoescape
           </div>
         </a>
@@ -59,8 +59,8 @@ export default function Test() {
             alt="first-project"
             className="w-[400px] h-[300px]"
           />
-          <div className="hidden group-hover:flex w-full h-10 bg-black text-white font-bold absolute bottom-0 items-center justify-center">
-            ecohome
+          <div className="opacity-0 group-hover:opacity-100 flex transition duration-500 w-full h-10 bg-black text-white font-bold absolute bottom-0 items-center justify-center">
+            Ecohome
           </div>
         </a>
       </div>

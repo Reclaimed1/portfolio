@@ -13,15 +13,15 @@ export default function Landing() {
     `px-4 py-2 rounded transition ${
       actualDisplay === view
         ? "text-purple-600 text-[20px] md:text-[25px] font-bold"
-        : "text-gray-600 hover:text-gray-200 text-[20px] md:text-[25px]"
+        : "text-gray-600 hover:text-gray-200 font-[400text-[20px] md:text-[25px]"
     }`;
   return (
     <div className="md:px-[38px] px-[20px] min-h-screen">
-      <div className="flex justify-between items-center">
-        <img
+      <div className="flex justify-between mt-4 md:py-5 items-center">
+        {/* <img
           src="Logo.png"
           className="md:w-[130px] md:h-[120px] w-[100px] h-[100px]"
-        />
+        /> */}
         <div className="md:space-x-15 ">
           <button
             onClick={() => setActualDisplay("home")}
@@ -106,15 +106,17 @@ export default function Landing() {
               >
                 View Projects
               </button>
-              <button
-                className={`${
-                  actualDisplay === "home"
-                    ? "bg-black w-[120px] h-[50px] rounded-xl shadow-xl p-1 text-white font-bold hover:bg-white hover:text-black border-2 border-black"
-                    : "hidden"
-                } `}
-              >
-                Download CV
-              </button>
+              <a href="Olani_Oluwatobi_Junaid_FullStack_CV.docx" download>
+                <button
+                  className={`${
+                    actualDisplay === "home"
+                      ? "bg-black w-[120px] h-[50px] rounded-xl shadow-xl p-1 text-white font-bold hover:bg-white hover:text-black border-2 border-black"
+                      : "hidden"
+                  } `}
+                >
+                  Download CV
+                </button>
+              </a>
             </div>
           </AnimatePresence>
         </div>
